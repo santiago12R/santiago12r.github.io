@@ -8,6 +8,16 @@
 <meta name="theme-color" content="#0b0f1d">
 <meta property="og:title" content="Santiago Rodriguez Jimenez · Portafolio">
 <meta property="og:description" content="Estudiante de Ingeniería de Software · Full Stack & Datos · Buscando práctica empresarial">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://santiago12r.github.io/">
+<meta property="og:image" content="https://santiago12r.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://santiago12r.github.io/assets/og.png">
+<link rel="alternate" hreflang="es" href="https://santiago12r.github.io/">
+<link rel="alternate" hreflang="en" href="https://santiago12r.github.io/en/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'><rect width='8' height='8' fill='%230b0f1d'/><rect x='2' y='1' width='4' height='2' fill='%23241a14'/><rect x='2' y='3' width='4' height='2' fill='%23e8b894'/><rect x='1' y='5' width='6' height='3' fill='%237dd3fc'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -237,7 +247,30 @@ details.more[open] dl{animation:abrir .45s cubic-bezier(.2,.8,.2,1)}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal,.srow .tile{opacity:1;transform:none}.scrollbar{display:none}}
-ition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== capturas de misiones ===== */
+.shot{margin:-4px -4px 4px;aspect-ratio:16/10;border:3px solid var(--txt);box-shadow:4px 4px 0 var(--sombra);overflow:hidden;position:relative;background:#070a16;display:block}
+.shot img{width:100%;height:100%;object-fit:cover;image-rendering:auto;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.quest:hover .shot img{transform:scale(1.05)}
+.shot .tag{position:absolute;left:8px;bottom:8px;font-family:var(--px);font-size:12px;background:#000c;color:var(--txt);padding:3px 7px;border:2px solid var(--txt)}
+.shot.art{display:grid;place-items:center;padding:14px;font-family:var(--vt);font-size:13px;line-height:1.5;color:var(--suave);background:radial-gradient(circle at 30% 20%,#1d2752,#070a16 70%)}
+.term{width:100%;background:#05070e;border:2px solid var(--borde);padding:10px 12px;white-space:pre;overflow:hidden}
+.term .k{color:var(--rosa)}.term .s{color:var(--verde)}.term .n{color:var(--amar)}.term .c{color:#6b76a6}
+.phone{width:92px;height:150px;border:4px solid var(--txt);background:#0b0f1d;padding:8px 6px;display:grid;grid-template-columns:1fr 1fr;gap:6px;box-shadow:4px 4px 0 var(--sombra)}
+.phone i{display:block;border:2px solid var(--sombra)}
+.dash{width:100%;display:grid;grid-template-columns:70px 1fr;gap:8px;height:100%}
+.dash .side{background:#05070e;border:2px solid var(--borde);display:flex;flex-direction:column;gap:6px;padding:8px}
+.dash .side i{height:8px;background:var(--borde)}.dash .side i:first-child{background:var(--amar)}
+.dash .main{background:#05070e;border:2px solid var(--borde);display:flex;align-items:flex-end;gap:8px;padding:10px}
+.dash .main i{flex:1;background:var(--cian);box-shadow:3px 0 0 var(--sombra)}
+.letters{display:grid;grid-template-columns:repeat(5,34px);gap:6px}
+.letters b{height:34px;display:grid;place-items:center;font-family:"Segoe Script","Comic Sans MS",cursive;font-size:22px;font-weight:400;background:#f4efe4;color:#111;border:2px solid var(--sombra)}
+.letters b.hit{outline:3px solid var(--amar)}
+.pred{margin-top:10px;font-family:var(--px);font-size:14px;color:var(--amar);text-align:center}
+.lang{font-family:var(--px);font-size:14px;font-weight:700;text-decoration:none;color:var(--txt);border:3px solid var(--txt);padding:5px 8px;box-shadow:3px 3px 0 var(--sombra);white-space:nowrap}
+.lang:hover{background:var(--amar);color:#1a1300}
+@media(max-width:900px){.lang{margin-left:auto}.hud .menu-btn{margin-left:0}}
+@media(max-width:420px){.hud .who{font-size:13px}}
 </style>
 </head>
 <body>
@@ -261,6 +294,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
     <li><a href="#guardar">Contacto</a></li>
    </ul>
   </nav>
+  <a class="lang" href="en/" hreflang="en" lang="en" title="English version">EN</a>
   <button class="btn sm menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menú</button>
  </div>
 </header>
@@ -287,7 +321,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
    </div>
 
    <div class="stats">
-    <a class="stat" href="#misiones"><b class="count" data-to="6">6</b> misiones</a>
+    <a class="stat" href="#misiones"><b class="count" data-to="7">7</b> misiones</a>
     <a class="stat" href="#logros"><b class="count" data-to="5">5</b> logros</a>
     <a class="stat" href="#misiones" data-filter="live"><b class="count" data-to="1">1</b> cliente real</a>
    </div>
@@ -334,6 +368,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
 
    <article id="q-casa" class="box quest reveal" data-s="live done">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="2" width="5" height="5" fill="#f2ecdf"/><rect x="6" y="3" width="1" height="3" fill="#f2ecdf"/><rect x="2" y="3" width="3" height="2" fill="#7a4a2a"/><rect x="2" y="0" width="1" height="1" fill="#9aa6cc"/><rect x="4" y="1" width="1" height="1" fill="#9aa6cc"/></svg><span class="badge b-live">★ Cliente real</span></div>
+    <a class="shot" href="https://casarendon.com"><img src="assets/capturas/casa-rendon.jpg" alt="Página de inicio del sitio Casa Rendón" width="800" height="500" loading="lazy"><span class="tag">casarendon.com</span></a>
     <h3>Casa Rendón</h3><p class="tipo">Sitio web en producción · 2026</p>
     <p>Sitio de una marca de café y vino de Andes, Antioquia: 7 secciones y reservas por WhatsApp.</p>
     <div class="loot"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
@@ -348,6 +383,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
 
    <article id="q-numi" class="box quest reveal" data-s="wip">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="4" height="8" fill="#9aa6cc"/><rect x="2" y="1" width="4" height="5" fill="#7ee08a"/><rect x="3" y="7" width="2" height="1" fill="#0b0f1d"/><rect x="3" y="2" width="1" height="1" fill="#ffd84d"/><rect x="4" y="4" width="1" height="1" fill="#ffd84d"/></svg><span class="badge b-wip">… En curso</span></div>
+    <div class="shot art" aria-hidden="true"><div class="phone"><i style="background:#ffd84d"></i><i style="background:#7ee08a"></i><i style="background:#8fdcff"></i><i style="background:#ff6b6b"></i><i style="background:#d2b8ff"></i><i style="background:#ffa94d"></i></div></div>
     <h3>Numi</h3><p class="tipo">App educativa móvil · 2026</p>
     <p>App para niños de primaria de zonas rurales de Medellín: 15 actividades en 5 materias y funcionamiento sin internet.</p>
     <div class="loot"><span>Flutter</span><span>Dart</span><span>MVVM</span></div>
@@ -361,6 +397,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
 
    <article id="q-blackjack" class="box quest reveal" data-s="done">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="1" width="4" height="6" fill="#f2ecdf"/><rect x="4" y="0" width="4" height="6" fill="#f2ecdf"/><rect x="1" y="2" width="1" height="1" fill="#ff6b6b"/><rect x="5" y="1" width="1" height="1" fill="#16161d"/><rect x="2" y="5" width="1" height="1" fill="#ff6b6b"/><rect x="6" y="4" width="1" height="1" fill="#16161d"/></svg><span class="badge b-done">✓ Completada</span></div>
+    <a class="shot" href="https://luism7p7.github.io/BlackJack/Casino/public/"><img src="assets/capturas/blackjack.jpg" alt="Mesa de BlackJack Royale con cartas repartidas" width="800" height="500" loading="lazy"><span class="tag">partida en curso</span></a>
     <h3>BlackJack Royale</h3><p class="tipo">Casino web multijugador · 2025</p>
     <p>Modo contra la máquina y multijugador en tiempo real por WebSockets, con 6 módulos de JavaScript y servidor en Python.</p>
     <div class="loot"><span>JavaScript</span><span>Python</span><span>WebSockets</span></div>
@@ -374,6 +411,11 @@ ition:none!important}.reveal{opacity:1;transform:none}}
 
    <article id="q-cinex" class="box quest reveal" data-s="done">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="2" width="8" height="5" fill="#c4a2ff"/><rect x="1" y="3" width="6" height="3" fill="#0b0f1d"/><rect x="0" y="0" width="2" height="2" fill="#f2ecdf"/><rect x="3" y="0" width="2" height="2" fill="#f2ecdf"/><rect x="6" y="0" width="2" height="2" fill="#f2ecdf"/><rect x="3" y="4" width="2" height="1" fill="#ffd84d"/></svg><span class="badge b-done">✓ Completada</span></div>
+    <div class="shot art" aria-hidden="true"><div class="term"><span class="k">GET</span> /api/funciones
+<span class="c">HTTP/1.1</span> <span class="n">200 OK</span>
+[{ <span class="s">"pelicula"</span>: <span class="s">"..."</span>,
+   <span class="s">"sala"</span>: <span class="n">3</span>,
+   <span class="s">"hora"</span>: <span class="s">"19:30"</span> }]</div></div>
     <h3>CineX</h3><p class="tipo">API REST · 2025</p>
     <p>API REST para gestionar un cine, con 8 clases de servicio.</p>
     <div class="loot"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
@@ -386,6 +428,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
 
    <article id="q-gafas" class="box quest reveal" data-s="done">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="3" width="8" height="2" fill="#16161d"/><rect x="1" y="2" width="2" height="4" fill="#7dd3fc"/><rect x="5" y="2" width="2" height="4" fill="#7dd3fc"/><rect x="3" y="3" width="2" height="1" fill="#9aa6cc"/><rect x="2" y="0" width="1" height="1" fill="#ffd84d"/><rect x="6" y="0" width="1" height="1" fill="#ffd84d"/></svg><span class="badge b-done">✓ Completada</span></div>
+    <a class="shot" href="https://youtu.be/G-rosUWGhHM"><img src="assets/capturas/gafas.jpg" alt="Gafas con sensor ultrasónico y buzzer montados en el marco" width="744" height="418" loading="lazy"><span class="tag">▶ video</span></a>
     <h3>Gafas de detección de proximidad</h3><p class="tipo">Arduino · proyecto final · 2025</p>
     <p>Gafas que detectan obstáculos con un sensor ultrasónico y avisan con alertas sonoras, como apoyo a personas con limitación visual.</p>
     <div class="loot"><span>Arduino</span><span>C/C++</span><span>Sensores</span></div>
@@ -399,6 +442,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
 
    <article id="q-numiadmin" class="box quest reveal" data-s="wip">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="1" width="8" height="6" fill="#9aa6cc"/><rect x="1" y="2" width="6" height="4" fill="#0b0f1d"/><rect x="1" y="4" width="1" height="2" fill="#7ee08a"/><rect x="3" y="3" width="1" height="3" fill="#7dd3fc"/><rect x="5" y="2" width="1" height="4" fill="#ffd84d"/></svg><span class="badge b-wip">… En curso</span></div>
+    <div class="shot art" aria-hidden="true"><div class="dash"><div class="side"><i></i><i></i><i></i><i></i></div><div class="main"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i></div></div></div>
     <h3>Numi Admin</h3><p class="tipo">Panel web administrativo · 2026</p>
     <p>Panel para gestionar usuarios, roles, contenido educativo y el progreso de los estudiantes de Numi, sobre los datos de Firestore.</p>
     <div class="loot"><span>Python</span><span>Flask</span><span>JavaScript</span><span>Firestore</span></div>
@@ -406,6 +450,19 @@ ition:none!important}.reveal{opacity:1;transform:none}}
      <dt>Objetivo</dt><dd>Darle a coordinadores y administradores una herramienta web que Numi no tenía.</dd>
      <dt>Reglas</dt><dd>No modificar la app móvil ni su funcionamiento sin internet; solo leer y gestionar lo que ya se sincroniza.</dd>
      <dt>Contexto</dt><dd>Proyecto integrador de Desarrollo Web Full Stack, 2026-2.</dd>
+    </dl></details>
+   </article>
+
+   <article id="q-emnist" class="box quest reveal" data-s="done">
+    <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="#f2ecdf"/><rect x="2" y="1" width="1" height="6" fill="#16161d"/><rect x="5" y="1" width="1" height="6" fill="#16161d"/><rect x="3" y="1" width="2" height="1" fill="#16161d"/><rect x="3" y="4" width="2" height="1" fill="#16161d"/><rect x="6" y="6" width="2" height="2" fill="#ffd84d"/></svg><span class="badge b-done">✓ Completada</span></div>
+    <div class="shot art" aria-hidden="true"><div><div class="letters"><b>a</b><b class="hit">R</b><b>e</b><b>K</b><b>s</b></div><p class="pred">PREDICCIÓN ▶ R</p></div></div>
+    <h3>Clasificador de letras EMNIST</h3><p class="tipo">Analítica de datos · machine learning · 2026</p>
+    <p>Modelo que reconoce letras escritas a mano del dataset EMNIST Letters, con una demo interactiva en Gradio para probarlo dibujando.</p>
+    <div class="loot"><span>Python</span><span>Machine learning</span><span>Gradio</span></div>
+    <details class="more"><summary>Ver misión</summary><dl>
+     <dt>Objetivo</dt><dd>Entrenar un modelo que clasifique letras manuscritas y dejarlo listo para que cualquiera lo pruebe.</dd>
+     <dt>Mi rol</dt><dd>Curvas de entrenamiento, selección y prueba del modelo, despliegue y la demo en Gradio.</dd>
+     <dt>Party</dt><dd>Práctica final de Analítica de Datos, en pareja.</dd>
     </dl></details>
    </article>
 
@@ -418,7 +475,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
  <div class="wrap">
   <div class="sec-head"><span class="n">02</span><h2>Inventario</h2><p>Lo que he usado, y dónde. Pasa el cursor por cada objeto para ver su nombre.</p></div>
   <div class="skills">
-   <div class="srow reveal"><span class="snum">01</span><div class="stit"><h3>Back-end</h3><p>APIs, lógica de negocio y servidores</p></div><ul class="tiles" aria-label="Back-end"><li class="tile" tabindex="0" data-n="Java"><img src="assets/icons/java.svg" alt="Java" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Spring Boot"><img src="assets/icons/spring.svg" alt="Spring Boot" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Python"><img src="assets/icons/python.svg" alt="Python" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Flask"><img src="assets/icons/flask.svg" alt="Flask" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="MySQL"><img src="assets/icons/mysql.svg" alt="MySQL" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="WebSockets"><img src="assets/icons/socketio.svg" alt="WebSockets" width="40" height="40" loading="lazy"></li></ul><div class="sused"><span>LO USÉ EN</span><p><a href="#q-cinex">CineX</a> · <a href="#q-blackjack">BlackJack Royale</a> · <a href="#q-numiadmin">Numi Admin</a></p></div></div>
+   <div class="srow reveal"><span class="snum">01</span><div class="stit"><h3>Back-end</h3><p>APIs, lógica de negocio y servidores</p></div><ul class="tiles" aria-label="Back-end"><li class="tile" tabindex="0" data-n="Java"><img src="assets/icons/java.svg" alt="Java" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Spring Boot"><img src="assets/icons/spring.svg" alt="Spring Boot" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Python"><img src="assets/icons/python.svg" alt="Python" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Flask"><img src="assets/icons/flask.svg" alt="Flask" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="MySQL"><img src="assets/icons/mysql.svg" alt="MySQL" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="WebSockets"><img src="assets/icons/socketio.svg" alt="WebSockets" width="40" height="40" loading="lazy"></li></ul><div class="sused"><span>LO USÉ EN</span><p><a href="#q-cinex">CineX</a> · <a href="#q-blackjack">BlackJack Royale</a> · <a href="#q-numiadmin">Numi Admin</a> · <a href="#q-emnist">EMNIST</a></p></div></div>
    <div class="srow reveal"><span class="snum">02</span><div class="stit"><h3>Web</h3><p>Sitios publicados y en uso</p></div><ul class="tiles" aria-label="Web"><li class="tile" tabindex="0" data-n="HTML"><img src="assets/icons/html5.svg" alt="HTML" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="CSS"><img src="assets/icons/css3.svg" alt="CSS" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="JavaScript"><img src="assets/icons/javascript.svg" alt="JavaScript" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="React"><img src="assets/icons/react.svg" alt="React" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Bootstrap"><img src="assets/icons/bootstrap.svg" alt="Bootstrap" width="40" height="40" loading="lazy"></li></ul><div class="sused"><span>LO USÉ EN</span><p><a href="#q-casa">Casa Rendón</a> · <a href="#q-blackjack">BlackJack Royale</a> · <a href="#q-numiadmin">Numi Admin</a></p></div></div>
    <div class="srow reveal"><span class="snum">03</span><div class="stit"><h3>Móvil</h3><p>Apps que funcionan sin internet</p></div><ul class="tiles" aria-label="Móvil"><li class="tile" tabindex="0" data-n="Flutter"><img src="assets/icons/flutter.svg" alt="Flutter" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Dart"><img src="assets/icons/dart.svg" alt="Dart" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="Firebase / Firestore"><img src="assets/icons/firebase.svg" alt="Firebase / Firestore" width="40" height="40" loading="lazy"></li></ul><div class="sused"><span>LO USÉ EN</span><p><a href="#q-numi">Numi</a> · <a href="#q-numiadmin">Numi Admin</a></p></div></div>
    <div class="srow reveal"><span class="snum">04</span><div class="stit"><h3>Hardware</h3><p>Sensores, actuadores y robots</p></div><ul class="tiles" aria-label="Hardware"><li class="tile" tabindex="0" data-n="Arduino"><img src="assets/icons/arduino.svg" alt="Arduino" width="40" height="40" loading="lazy"></li><li class="tile" tabindex="0" data-n="C / C++"><img src="assets/icons/cplusplus.svg" alt="C / C++" width="40" height="40" loading="lazy"></li></ul><div class="sused"><span>LO USÉ EN</span><p><a href="#q-gafas">Gafas de detección de proximidad</a></p></div></div>
@@ -450,7 +507,7 @@ ition:none!important}.reveal{opacity:1;transform:none}}
     <li class="stop reveal"><div class="node">1-1</div><div><b>2023</b><span>Empiezo Ingeniería de Software en la U. Cooperativa</span></div></li>
     <li class="stop reveal"><div class="node">1-2</div><div><b>2024</b><span>Estructuras de datos en Python</span></div></li>
     <li class="stop reveal"><div class="node">2-1</div><div><b>2025</b><span>BlackJack, CineX y Computación Ubicua</span></div></li>
-    <li class="stop now reveal"><div class="node">2-2</div><div><b>2026</b><span>Casa Rendón, Numi y certificaciones</span></div></li>
+    <li class="stop now reveal"><div class="node">2-2</div><div><b>2026</b><span>Casa Rendón, Numi, EMNIST y certificaciones</span></div></li>
     <li class="stop next reveal"><div class="node">3-1</div><div><b>SIGUE</b><span>Práctica empresarial</span></div></li>
     <li class="stop next reveal"><div class="node">★</div><div><b>2027</b><span>Fin de la carrera (previsto)</span></div></li>
    </ol>
@@ -561,7 +618,7 @@ const setFilter=f=>{fb.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f)
 fb.forEach(b=>b.onclick=()=>setFilter(b.dataset.f));
 $$('.stat[data-filter]').forEach(a=>a.addEventListener('click',()=>setFilter(a.dataset.filter)));
 let opened=new Set();
-$$('details.more').forEach((d,i)=>d.addEventListener('toggle',()=>{if(d.open){opened.add(i);if(opened.size===6)toast('Logro: Leíste todas las misiones');}}));
+$$('details.more').forEach((d,i)=>d.addEventListener('toggle',()=>{if(d.open){opened.add(i);if(opened.size===$$('details.more').length)toast('Logro: Leíste todas las misiones');}}));
 
 // flip card
 $('#flipBtn').onclick=()=>$('#flip').classList.toggle('on');
