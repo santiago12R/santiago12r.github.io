@@ -172,6 +172,8 @@ section[id],.quest{scroll-margin-top:84px}
 .flip.on{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;backface-visibility:hidden;padding:18px;display:flex;flex-direction:column;gap:10px}
 .face.back{transform:rotateY(180deg)}
+.face .foto{width:100%;aspect-ratio:1;object-fit:cover;border:3px solid var(--txt);box-shadow:4px 4px 0 var(--sombra);image-rendering:auto}
+.face.back h3{margin-top:4px}
 .face h3{font-family:var(--px);font-size:16px;color:var(--amar)}
 .face .kv{display:flex;justify-content:space-between;gap:8px;border-bottom:2px dotted var(--borde);font-size:14px;padding:3px 0}
 .face .kv b{color:var(--cian);font-weight:normal}
@@ -474,13 +476,13 @@ ition:none!important}.reveal{opacity:1;transform:none}}
       <div class="kv">Estado <b style="color:var(--verde)">Disponible</b></div>
      </div>
      <div class="box face back">
+      <img class="foto" src="assets/foto.jpg" alt="Foto de Santiago Rodriguez Jimenez" width="800" height="800" loading="lazy">
       <h3>BUSCANDO</h3>
       <p>Práctica empresarial en <b style="color:var(--amar)">desarrollo full stack</b> o <b style="color:var(--amar)">analítica de datos</b>.</p>
-      <p style="color:var(--suave)">Presencial, híbrida o remota.</p>
       <a class="btn sm a" href="#guardar" style="margin-top:auto">Hablemos ▶</a>
      </div>
     </div></div>
-    <button class="btn sm" id="flipBtn" style="margin-top:16px">↻ Voltear ficha</button>
+    <button class="btn sm" id="flipBtn" style="margin-top:16px">↻ Ver mi foto</button>
    </div>
    <div>
     <p class="bio">Me gusta construir cosas que la gente usa: desde un sitio para un cliente real hasta una app para niños que no tienen internet. Aprendo rápido, trabajo bien en equipo y me tomo en serio los tiempos de entrega.</p>
