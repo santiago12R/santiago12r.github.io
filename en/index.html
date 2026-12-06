@@ -383,7 +383,7 @@ details.more[open] dl{animation:abrir .45s cubic-bezier(.2,.8,.2,1)}
 
    <article id="q-numi" class="box quest reveal" data-s="wip">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="0" width="4" height="8" fill="#9aa6cc"/><rect x="2" y="1" width="4" height="5" fill="#7ee08a"/><rect x="3" y="7" width="2" height="1" fill="#0b0f1d"/><rect x="3" y="2" width="1" height="1" fill="#ffd84d"/><rect x="4" y="4" width="1" height="1" fill="#ffd84d"/></svg><span class="badge b-wip">… In progress</span></div>
-    <div class="shot art" aria-hidden="true"><div class="phone"><i style="background:#ffd84d"></i><i style="background:#7ee08a"></i><i style="background:#8fdcff"></i><i style="background:#ff6b6b"></i><i style="background:#d2b8ff"></i><i style="background:#ffa94d"></i></div></div>
+    <a class="shot" href="https://github.com/geminitodo5-sketch/app-educativa-medellin"><img src="../assets/capturas/numi.jpg" alt="Numi app screens: home with the 5 subjects and math activities" width="800" height="500" loading="lazy"><span class="tag">mobile app</span></a>
     <h3>Numi</h3><p class="tipo">Educational mobile app · 2026</p>
     <p>App for primary school kids in rural Medellín: 15 activities across 5 subjects, works offline.</p>
     <div class="loot"><span>Flutter</span><span>Dart</span><span>MVVM</span></div>
@@ -442,7 +442,7 @@ details.more[open] dl{animation:abrir .45s cubic-bezier(.2,.8,.2,1)}
 
    <article id="q-numiadmin" class="box quest reveal" data-s="wip">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="1" width="8" height="6" fill="#9aa6cc"/><rect x="1" y="2" width="6" height="4" fill="#0b0f1d"/><rect x="1" y="4" width="1" height="2" fill="#7ee08a"/><rect x="3" y="3" width="1" height="3" fill="#7dd3fc"/><rect x="5" y="2" width="1" height="4" fill="#ffd84d"/></svg><span class="badge b-wip">… In progress</span></div>
-    <div class="shot art" aria-hidden="true"><div class="dash"><div class="side"><i></i><i></i><i></i><i></i></div><div class="main"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:65%"></i></div></div></div>
+    <div class="shot"><img src="../assets/capturas/numi-admin.jpg" alt="Numi admin dashboard with schools, teachers, groups and students" width="800" height="500" loading="lazy"><span class="tag">admin dashboard</span></div>
     <h3>Numi Admin</h3><p class="tipo">Admin web panel · 2026</p>
     <p>Panel to manage Numi’s users, roles, learning content and student progress, on top of Firestore data.</p>
     <div class="loot"><span>Python</span><span>Flask</span><span>JavaScript</span><span>Firestore</span></div>
@@ -455,15 +455,18 @@ details.more[open] dl{animation:abrir .45s cubic-bezier(.2,.8,.2,1)}
 
    <article id="q-emnist" class="box quest reveal" data-s="done">
     <div class="q-top"><svg class="q-ico" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="0" y="0" width="8" height="8" fill="#f2ecdf"/><rect x="2" y="1" width="1" height="6" fill="#16161d"/><rect x="5" y="1" width="1" height="6" fill="#16161d"/><rect x="3" y="1" width="2" height="1" fill="#16161d"/><rect x="3" y="4" width="2" height="1" fill="#16161d"/><rect x="6" y="6" width="2" height="2" fill="#ffd84d"/></svg><span class="badge b-done">✓ Completed</span></div>
-    <div class="shot art" aria-hidden="true"><div><div class="letters"><b>a</b><b class="hit">R</b><b>e</b><b>K</b><b>s</b></div><p class="pred">PREDICTION ▶ R</p></div></div>
+    <a class="shot" href="https://github.com/santiago12R/santiago12r.github.io/blob/main/proyectos/emnist/Practica_Final_EMNIST_Mejia_Rodriguez.ipynb"><img src="../assets/capturas/emnist.jpg" alt="Ten test letters with the model prediction: 10 out of 10 correct" width="800" height="500" loading="lazy"><span class="tag">10 / 10 correct</span></a>
     <h3>EMNIST letter classifier</h3><p class="tipo">Data analytics · machine learning · 2026</p>
-    <p>Model that recognizes handwritten letters from the EMNIST Letters dataset, with an interactive Gradio demo to try it by drawing.</p>
-    <div class="loot"><span>Python</span><span>Machine learning</span><span>Gradio</span></div>
+    <p>Neural network that recognizes handwritten letters (26 classes) with <b style="color:var(--amar)">86%</b> accuracy on 20,800 test images, plus a Gradio app to try it with your own photos.</p>
+    <div class="loot"><span>Python</span><span>TensorFlow / Keras</span><span>scikit-learn</span><span>pandas</span><span>Gradio</span></div>
     <details class="more"><summary>View quest</summary><dl>
      <dt>Goal</dt><dd>Train a model that classifies handwritten letters and make it ready for anyone to try.</dd>
+     <dt>How</dt><dd>7 experiments comparing network size and learning rate, with early stopping. The one with the lowest validation loss (256 neurons) was chosen before touching the test data.</dd>
+     <dt>Reward</dt><dd>0.859 accuracy and 0.859 macro F1 on the test set; 10 out of 10 correct in the app tests, including 5 letters we wrote ourselves.</dd>
      <dt>My role</dt><dd>Training curves, model selection and testing, deployment and the Gradio demo.</dd>
      <dt>Party</dt><dd>Final project for Data Analytics, in pairs.</dd>
     </dl></details>
+    <div class="q-actions"><a class="btn sm a" href="https://github.com/santiago12R/santiago12r.github.io/blob/main/proyectos/emnist/Practica_Final_EMNIST_Mejia_Rodriguez.ipynb">View notebook ↗</a></div>
    </article>
 
   </div>
